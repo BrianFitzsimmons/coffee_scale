@@ -1,0 +1,8 @@
+# GOWIN build output
+fpga_project/impl/
+
+# GOWIN per-user settings
+*.gprj.user
+
+# Editor
+.vscode/
