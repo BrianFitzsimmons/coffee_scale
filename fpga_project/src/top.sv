@@ -1,16 +1,23 @@
 module top(
     input clk_i,        // 27 MHz on pin 52
     input timer_btn,    // Onboard button S1, active-low, pin 4
+    input scale_btn,    // Onboard button S2, active-low, pin 3
     
-    inout tm_dio_io,
+    inout tm1_dio_io,   // Timer Display DIO, pin 32
+    inout tm2_dio_io,   // Scale Display DIO, pin 49
     
-    output tm_clk_o,    // TM1637 CLK, pin 31
+    output tm1_clk_o,   // Timer Display CLK, pin 31
+    output tm2_clk_o,   // Scale Display CLK, pin 48
+
+    input  hx_dt_i,     // HX711 DT, pin 55
+    output hx_sck_o,    // HX711 SCK, pin 54
+
     output [5:0] led_o  // Onboard LEDs, active low, pins 10-16
     );
 
     logic [0:0] timer_rst, timer_en;
     logic [15:0] time_w;
-    logic tm_dio_w;
+    logic tm1_dio_w;
 
     // ----------- Timer -----------
     timer_ctrl timerfsm (
@@ -34,27 +41,43 @@ module top(
         .reset_i (1'b0),
         .digits_i(time_w),
         .colon_i (1'b1),
-        .tm_clk_o(tm_clk_o),
-        .tm_dio_o(tm_dio_w)
+        .tm_clk_o(tm1_clk_o),
+        .tm_dio_o(tm1_dio_w)
     );
-    assign tm_dio_io = tm_dio_w ? 1'bz : 1'b0;   // 1 = release, 0 = pull low
+    assign tm1_dio_io = tm1_dio_w ? 1'bz : 1'b0;   // 1 = release, 0 = pull low
 
 
     logic [15:0] weight_o;
-    logic [0:0] valid_o;
+    logic [0:0] valid_o, tare_i;
+    logic tm2_dio_w;
 
     // ----------- Scale Reading -----------
+    
+    // Delete Later -- Tare Place holder:
+    assign tare_i = 1'b0;
+
     weight scale_read (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .dt_i(dt_i),
+        .tare_i(tare_i)
+        .dt_i(hx_dt_i),
 
+        .sck_o(hx_sck_o),
         .weight_o(weight_o),
         .valid_o(valid_o)
     );
 
     // ----------- Scale Display -----------
-    
+    display scale_display (
+        .clk_i(clk_i),
+        .reset_i(1'b0),
+        .digits_i(weight_o),
+        .colon_i(1'b0),
+
+        .tm_clk_o(tm2_clk_o),
+        .tm_dio_o(tm2_dio_w)
+    );
+    assign tm2_dio_io = tm2_dio_w ? 1'bz : 1'b0;   // 1 = release, 0 = pull low
 
     // ----------- LEDs -----------
     assign led_o = ~time_w[5:0];
