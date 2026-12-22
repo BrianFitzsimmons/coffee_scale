@@ -47,12 +47,12 @@ module top(
     assign tm1_dio_io = tm1_dio_w ? 1'bz : 1'b0;   // 1 = release, 0 = pull low
 
 
-    logic [15:0] weight_o;
+    logic signed [15:0] weight_o;
     logic [0:0] valid_o, tare_i;
     logic tm2_dio_w;
 
     // ----------- Scale Reading -----------
-    
+
     // Delete Later -- Tare Place holder:
     assign tare_i = 1'b0;
 
