@@ -48,18 +48,18 @@ module top(
 
 
     logic signed [15:0] weight_o;
-    logic [0:0] valid_o, tare_i;
+    logic [0:0] valid_o, tare, scale_on, scale_off;
     logic tm2_dio_w;
 
     // ----------- Scale Reading -----------
 
     // Delete Later -- Tare Place holder:
-    assign tare_i = 1'b0;
+    assign tare = 1'b0;
 
     weight scale_read (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .tare_i(tare_i),
+        .tare_i(tare),
         .dt_i(hx_dt_i),
 
         .sck_o(hx_sck_o),
@@ -67,11 +67,19 @@ module top(
         .valid_o(valid_o)
     );
 
+    scale_ctrl scale_fsm (
+        .clk_i(clk_i),
+        .btn_i(~timer_btn),
+
+        .scale_on_o(scale_on),
+        .tare_o(tare)
+    );
+
     // ----------- Scale Display -----------
     display scale_display (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .digits_i(16'h1234),
+        .digits_i(weight_o),
         .colon_i(1'b0),
 
         .tm_clk_o(tm2_clk_o),
