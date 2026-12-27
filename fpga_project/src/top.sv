@@ -71,7 +71,7 @@ module top(
     display scale_display (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .digits_i(weight_o),
+        .digits_i(16'h1234),
         .colon_i(1'b0),
 
         .tm_clk_o(tm2_clk_o),

@@ -2,7 +2,7 @@
 
 // 27 MHz onboard crystal
 IO_LOC  "clk_i" 52;
-IO_PORT "clk_i" PULL_MODE=UP;
+IO_PORT "clk_i" IO_TYPE=LVCMOS33 PULL_MODE=UP;
 
 // Timer Button S1, active-low
 IO_LOC  "timer_btn" 4;
