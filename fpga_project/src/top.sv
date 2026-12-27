@@ -9,8 +9,8 @@ module top(
     output tm1_clk_o,   // Timer Display CLK, pin 31
     output tm2_clk_o,   // Scale Display CLK, pin 48
 
-    input  hx_dt_i,     // HX711 DT, pin 55
-    output hx_sck_o,    // HX711 SCK, pin 54
+    input  hx_dt_i,     // HX711 DT, pin 76
+    output hx_sck_o,    // HX711 SCK, pin 77
 
     output [5:0] led_o  // Onboard LEDs, active low, pins 10-16
     );
@@ -59,7 +59,7 @@ module top(
     weight scale_read (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .tare_i(tare_i)
+        .tare_i(tare_i),
         .dt_i(hx_dt_i),
 
         .sck_o(hx_sck_o),
