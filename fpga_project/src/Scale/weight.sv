@@ -9,14 +9,14 @@ module weight (
     output logic valid_o
     );
     // Calibration: tenths of a gram per count, times 2^16
-    localparam signed [16:0] scale_lp = 17'sd1214;
+    localparam signed [16:0] cal_factor_lp = 17'sd3604;
     
     logic signed [23:0] raw_o;
 
     logic signed [23:0] tare_offset;
-    logic signed [23:0] tare_weight;
+    logic signed [24:0] tare_weight;
 
-    assign weight_o = tare_weight[19:4];
+    logic signed [41:0] corrected_weight;
 
     // ----------- Sample Raw Value -----------
     hx711 #(
@@ -39,5 +39,11 @@ module weight (
 
 
     // ----------- Calibrate and Smooth Value -----------
+    assign corrected_weight = tare_weight * cal_factor_lp;
+
+    // Divide by 2^16, rounded to the nearest tenth of a gram
+    always_ff @(posedge clk_i) begin
+        weight_o <= 16'((corrected_weight + 42'sd32768) >>> 16);
+    end
 
 endmodule

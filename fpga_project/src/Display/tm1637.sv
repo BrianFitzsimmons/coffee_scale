@@ -4,6 +4,7 @@ module tm1637 #(
     )(
     input clk_i,
     input reset_i,
+    input on_i,
     input [31:0] data_i,    // 4 segment bytes, leftmost digit in [31:24]
     output tm_clk_o,
     output tm_dio_o         // 0 = pull low, 1 = release
@@ -133,10 +134,17 @@ module tm1637 #(
     // ------------ Data Latch -------------
     // Copy data_i once per update (while IDLE) so a frame never mixes old and new digits
     logic [31:0] data_r;
+    logic [0:0] on_r;
 
     always_ff @(posedge clk_i) begin
-        if (reset_i) data_r <= '0;
-        else if (curr_S == IDLE) data_r <= data_i;
+        if (reset_i) begin
+            data_r <= '0;
+            on_r <= 1'b0;
+        end
+        else if (curr_S == IDLE) begin
+            data_r <= data_i;
+            on_r <= on_i;
+        end
     end
 
     // ------------ Byte Lookup -------------
@@ -145,13 +153,13 @@ module tm1637 #(
 
     always_comb begin
         case (byte_count)
-            3'd0 : curr_byte = 8'h40;           // data command: write, auto-increment
-            3'd1 : curr_byte = 8'hC0;           // address command: start at digit 0
-            3'd2 : curr_byte = data_r[31:24];   // digit 0 (leftmost)
-            3'd3 : curr_byte = data_r[23:16];   // digit 1
-            3'd4 : curr_byte = data_r[15:8];    // digit 2
-            3'd5 : curr_byte = data_r[7:0];     // digit 3 (rightmost)
-            3'd6 : curr_byte = 8'h8F;           // display on, max brightness
+            3'd0 : curr_byte = 8'h40;                   // data command: write, auto-increment
+            3'd1 : curr_byte = 8'hC0;                   // address command: start at digit 0
+            3'd2 : curr_byte = data_r[31:24];           // digit 0 (leftmost)
+            3'd3 : curr_byte = data_r[23:16];           // digit 1
+            3'd4 : curr_byte = data_r[15:8];            // digit 2
+            3'd5 : curr_byte = data_r[7:0];             // digit 3 (rightmost)
+            3'd6 : curr_byte = on_r ? 8'h8F : 8'h80;    // display on, max brightness
             default : curr_byte = 8'h00;
         endcase
     end

@@ -3,6 +3,7 @@
 module display (
     input clk_i,
     input reset_i,
+    input on_i,
     input [15:0] digits_i,  // raw hex digits to be converted
     input colon_i,          // 1 = colon on
 
@@ -31,6 +32,7 @@ module display (
     tm1637 tm1637_inst (
         .clk_i  (clk_i),
         .reset_i(reset_i),
+        .on_i(on_i),
         .data_i ({tm_byte[0], tm_byte[1], tm_byte[2], tm_byte[3]}),  // 32 bits
         .tm_clk_o(tm_clk_o),
         .tm_dio_o(tm_dio_o)

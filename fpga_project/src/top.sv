@@ -15,11 +15,14 @@ module top(
     output [5:0] led_o  // Onboard LEDs, active low, pins 10-16
     );
 
+    logic [0:0] scale_on;
+
+    // ----------- Timer -----------
+    
     logic [0:0] timer_rst, timer_en;
     logic [15:0] time_w;
     logic tm1_dio_w;
 
-    // ----------- Timer -----------
     timer_ctrl timerfsm (
         .clk_i(clk_i),
         .btn_i(~timer_btn),
@@ -39,6 +42,7 @@ module top(
     display timer_display (
         .clk_i(clk_i),
         .reset_i (1'b0),
+        .on_i(scale_on),
         .digits_i(time_w),
         .colon_i (1'b1),
         .tm_clk_o(tm1_clk_o),
@@ -47,14 +51,12 @@ module top(
     assign tm1_dio_io = tm1_dio_w ? 1'bz : 1'b0;   // 1 = release, 0 = pull low
 
 
-    logic signed [15:0] weight_o;
-    logic [0:0] valid_o, tare, scale_on, scale_off;
+    // ----------- Scale -----------
+    
+    logic signed [15:0] weight_bin;
+    logic [15:0] weight_BCD;
+    logic [0:0] valid_o, tare, colon;
     logic tm2_dio_w;
-
-    // ----------- Scale Reading -----------
-
-    // Delete Later -- Tare Place holder:
-    assign tare = 1'b0;
 
     weight scale_read (
         .clk_i(clk_i),
@@ -63,24 +65,30 @@ module top(
         .dt_i(hx_dt_i),
 
         .sck_o(hx_sck_o),
-        .weight_o(weight_o),
+        .weight_o(weight_bin),
         .valid_o(valid_o)
     );
 
     scale_ctrl scale_fsm (
         .clk_i(clk_i),
-        .btn_i(~timer_btn),
+        .btn_i(~scale_btn),
 
         .scale_on_o(scale_on),
         .tare_o(tare)
+    );
+
+    bin2BCD value_conversion (
+        .weight_bin_i(weight_bin),
+        .weight_BCD_o(weight_BCD)
     );
 
     // ----------- Scale Display -----------
     display scale_display (
         .clk_i(clk_i),
         .reset_i(1'b0),
-        .digits_i(weight_o),
-        .colon_i(1'b0),
+        .on_i(scale_on),
+        .digits_i(weight_BCD),
+        .colon_i(weight_bin[15]),   // Uses msb of signed binary value
 
         .tm_clk_o(tm2_clk_o),
         .tm_dio_o(tm2_dio_w)

@@ -7,7 +7,9 @@
     <FileList>
         <File path="src/Display/display.sv" type="file.verilog" enable="1"/>
         <File path="src/Display/tm1637.sv" type="file.verilog" enable="1"/>
+        <File path="src/Scale/bin2BCD.sv" type="file.verilog" enable="1"/>
         <File path="src/Scale/hx711.sv" type="file.verilog" enable="1"/>
+        <File path="src/Scale/scale_ctrl.sv" type="file.verilog" enable="1"/>
         <File path="src/Scale/weight.sv" type="file.verilog" enable="1"/>
         <File path="src/Shared_Modules/counter_roll.sv" type="file.verilog" enable="1"/>
         <File path="src/Shared_Modules/counter_sat.sv" type="file.verilog" enable="1"/>
