@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Wiring diagram for the coffee scale and timer" xmlns:c2pa="http://c2pa.org/manifest"><rect width="1200" height="880" fill="#fff"/>
+<text x="40" y="48" font-size="26" text-anchor="start" font-weight="700" fill="#1f2933">Coffee Scale and Timer: Wiring</text>
+<text x="40" y="76" font-size="16" text-anchor="start" font-weight="400" fill="#52606d">Pins follow fpga_project/src/constraints.cst. A dot marks a connection; lines that cross without a dot are not connected.</text>
+<polyline points="340,150 620,150" fill="none" stroke="#1769c2" stroke-width="3"/>
+<polyline points="340,180 620,180" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="340,340 620,340" fill="none" stroke="#1769c2" stroke-width="3"/>
+<polyline points="340,370 620,370" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="340,530 620,530" fill="none" stroke="#1769c2" stroke-width="3"/>
+<polyline points="340,560 620,560" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="340,700 460,700 460,250" fill="none" stroke="#222222" stroke-width="3"/>
+<polyline points="340,740 510,740 510,220" fill="none" stroke="#d62828" stroke-width="3"/>
+<polyline points="510,220 620,220" fill="none" stroke="#d62828" stroke-width="3"/>
+<polyline points="510,410 620,410" fill="none" stroke="#d62828" stroke-width="3"/>
+<polyline points="510,600 620,600" fill="none" stroke="#d62828" stroke-width="3"/>
+<polyline points="460,250 620,250" fill="none" stroke="#222222" stroke-width="3"/>
+<polyline points="460,440 620,440" fill="none" stroke="#222222" stroke-width="3"/>
+<polyline points="460,630 620,630" fill="none" stroke="#222222" stroke-width="3"/>
+<circle cx="510" cy="410" r="5.5" fill="#d62828"/>
+<circle cx="510" cy="600" r="5.5" fill="#d62828"/>
+<circle cx="460" cy="440" r="5.5" fill="#222222"/>
+<circle cx="460" cy="630" r="5.5" fill="#222222"/>
+<polyline points="800,150 1010,150" fill="none" stroke="#c2387e" stroke-width="3"/>
+<polyline points="960,150 960,540" fill="none" stroke="#c2387e" stroke-width="3"/>
+<circle cx="960" cy="150" r="5.5" fill="#c2387e"/>
+<polyline points="960,280 1010,280" fill="none" stroke="#c2387e" stroke-width="3"/>
+<circle cx="960" cy="280" r="5.5" fill="#c2387e"/>
+<polyline points="960,410 1010,410" fill="none" stroke="#c2387e" stroke-width="3"/>
+<circle cx="960" cy="410" r="5.5" fill="#c2387e"/>
+<polyline points="960,540 1010,540" fill="none" stroke="#c2387e" stroke-width="3"/>
+<polyline points="800,180 1010,180" fill="none" stroke="#6b7280" stroke-width="3"/>
+<polyline points="930,180 930,570" fill="none" stroke="#6b7280" stroke-width="3"/>
+<circle cx="930" cy="180" r="5.5" fill="#6b7280"/>
+<polyline points="930,310 1010,310" fill="none" stroke="#6b7280" stroke-width="3"/>
+<circle cx="930" cy="310" r="5.5" fill="#6b7280"/>
+<polyline points="930,440 1010,440" fill="none" stroke="#6b7280" stroke-width="3"/>
+<circle cx="930" cy="440" r="5.5" fill="#6b7280"/>
+<polyline points="930,570 1010,570" fill="none" stroke="#6b7280" stroke-width="3"/>
+<polyline points="800,210 1010,210" fill="none" stroke="#7b3fb5" stroke-width="3"/>
+<polyline points="900,210 900,600" fill="none" stroke="#7b3fb5" stroke-width="3"/>
+<circle cx="900" cy="210" r="5.5" fill="#7b3fb5"/>
+<polyline points="900,340 1010,340" fill="none" stroke="#7b3fb5" stroke-width="3"/>
+<circle cx="900" cy="340" r="5.5" fill="#7b3fb5"/>
+<polyline points="900,470 1010,470" fill="none" stroke="#7b3fb5" stroke-width="3"/>
+<circle cx="900" cy="470" r="5.5" fill="#7b3fb5"/>
+<polyline points="900,600 1010,600" fill="none" stroke="#7b3fb5" stroke-width="3"/>
+<polyline points="800,240 1010,240" fill="none" stroke="#16845b" stroke-width="3"/>
+<polyline points="870,240 870,630" fill="none" stroke="#16845b" stroke-width="3"/>
+<circle cx="870" cy="240" r="5.5" fill="#16845b"/>
+<polyline points="870,370 1010,370" fill="none" stroke="#16845b" stroke-width="3"/>
+<circle cx="870" cy="370" r="5.5" fill="#16845b"/>
+<polyline points="870,500 1010,500" fill="none" stroke="#16845b" stroke-width="3"/>
+<circle cx="870" cy="500" r="5.5" fill="#16845b"/>
+<polyline points="870,630 1010,630" fill="none" stroke="#16845b" stroke-width="3"/>
+<rect x="60" y="110" width="280" height="670" rx="8" fill="#e8f1fb" stroke="#52606d" stroke-width="2"/>
+<rect x="150" y="98" width="100" height="34" rx="8" fill="#cbd2d9" stroke="#52606d" stroke-width="2"/>
+<text x="200" y="121" font-size="16" text-anchor="middle" font-weight="400" fill="#1f2933">USB-C</text>
+<rect x="150" y="758" width="100" height="34" rx="8" fill="#cbd2d9" stroke="#52606d" stroke-width="2"/>
+<text x="200" y="781" font-size="16" text-anchor="middle" font-weight="400" fill="#1f2933">HDMI</text>
+<text x="80" y="200" font-size="22" text-anchor="start" font-weight="700" fill="#1f2933">Tang Nano 9K</text>
+<text x="80" y="226" font-size="16" text-anchor="start" font-weight="400" fill="#52606d">GW1NR-9 FPGA</text>
+<text x="80" y="330" font-size="16" text-anchor="start" font-weight="700" fill="#1f2933">On the board</text>
+<text x="80" y="356" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">S1: timer, pin 4</text>
+<text x="80" y="380" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">S2: scale, pin 3</text>
+<text x="80" y="404" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">27 MHz clock, pin 52</text>
+<rect x="334" y="144" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="156" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">77</text>
+<rect x="334" y="174" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="186" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">76</text>
+<rect x="334" y="334" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="346" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">48</text>
+<rect x="334" y="364" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="376" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">49</text>
+<rect x="334" y="524" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="536" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">31</text>
+<rect x="334" y="554" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="566" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">32</text>
+<rect x="334" y="694" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="706" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">GND</text>
+<rect x="334" y="734" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="324" y="746" font-size="17" text-anchor="end" font-weight="700" fill="#1f2933">3V3</text>
+<rect x="620" y="122" width="180" height="142" rx="8" fill="#e6f5ee" stroke="#52606d" stroke-width="2"/>
+<rect x="614" y="144" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="156" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">SCK</text>
+<rect x="614" y="174" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="186" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">DT</text>
+<rect x="614" y="214" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="226" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">VCC</text>
+<rect x="614" y="244" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="256" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">GND</text>
+<text x="710" y="110" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">HX711</text>
+<rect x="794" y="144" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="784" y="156" font-size="17" text-anchor="end" font-weight="400" fill="#1f2933">E+</text>
+<rect x="794" y="174" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="784" y="186" font-size="17" text-anchor="end" font-weight="400" fill="#1f2933">E-</text>
+<rect x="794" y="204" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="784" y="216" font-size="17" text-anchor="end" font-weight="400" fill="#1f2933">A-</text>
+<rect x="794" y="234" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="784" y="246" font-size="17" text-anchor="end" font-weight="400" fill="#1f2933">A+</text>
+<rect x="620" y="312" width="180" height="142" rx="8" fill="#fdf3e3" stroke="#52606d" stroke-width="2"/>
+<rect x="614" y="334" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="346" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">CLK</text>
+<rect x="614" y="364" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="376" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">DIO</text>
+<rect x="614" y="404" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="416" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">VCC</text>
+<rect x="614" y="434" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="446" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">GND</text>
+<text x="710" y="300" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Scale display</text>
+<rect x="690" y="345" width="98" height="46" rx="4" fill="#1f2933"/>
+<text x="739" y="378" font-size="28" text-anchor="middle" font-weight="700" fill="#ff6b5e">8888</text>
+<text x="739" y="416" font-size="15" text-anchor="middle" font-weight="400" fill="#52606d">TM1637</text>
+<rect x="620" y="502" width="180" height="142" rx="8" fill="#fdf3e3" stroke="#52606d" stroke-width="2"/>
+<rect x="614" y="524" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="536" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">CLK</text>
+<rect x="614" y="554" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="566" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">DIO</text>
+<rect x="614" y="594" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="606" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">VCC</text>
+<rect x="614" y="624" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="636" y="636" font-size="17" text-anchor="start" font-weight="400" fill="#1f2933">GND</text>
+<text x="710" y="490" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Timer display</text>
+<rect x="690" y="535" width="98" height="46" rx="4" fill="#1f2933"/>
+<text x="739" y="568" font-size="28" text-anchor="middle" font-weight="700" fill="#ff6b5e">00:00</text>
+<text x="739" y="606" font-size="15" text-anchor="middle" font-weight="400" fill="#52606d">TM1637</text>
+<rect x="1010" y="132" width="150" height="126" rx="8" fill="#f0ebf8" stroke="#52606d" stroke-width="2"/>
+<rect x="1004" y="144" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="156" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E+</text>
+<rect x="1004" y="174" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="186" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E-</text>
+<rect x="1004" y="204" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="216" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A-</text>
+<rect x="1004" y="234" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="246" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A+</text>
+<text x="1108" y="190" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Cell 1</text>
+<text x="1108" y="212" font-size="16" text-anchor="middle" font-weight="400" fill="#52606d">1 kg</text>
+<rect x="1010" y="262" width="150" height="126" rx="8" fill="#f0ebf8" stroke="#52606d" stroke-width="2"/>
+<rect x="1004" y="274" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="286" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E+</text>
+<rect x="1004" y="304" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="316" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E-</text>
+<rect x="1004" y="334" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="346" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A-</text>
+<rect x="1004" y="364" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="376" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A+</text>
+<text x="1108" y="320" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Cell 2</text>
+<text x="1108" y="342" font-size="16" text-anchor="middle" font-weight="400" fill="#52606d">1 kg</text>
+<rect x="1010" y="392" width="150" height="126" rx="8" fill="#f0ebf8" stroke="#52606d" stroke-width="2"/>
+<rect x="1004" y="404" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="416" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E+</text>
+<rect x="1004" y="434" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="446" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E-</text>
+<rect x="1004" y="464" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="476" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A-</text>
+<rect x="1004" y="494" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="506" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A+</text>
+<text x="1108" y="450" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Cell 3</text>
+<text x="1108" y="472" font-size="16" text-anchor="middle" font-weight="400" fill="#52606d">1 kg</text>
+<rect x="1010" y="522" width="150" height="126" rx="8" fill="#f0ebf8" stroke="#52606d" stroke-width="2"/>
+<rect x="1004" y="534" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="546" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E+</text>
+<rect x="1004" y="564" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="576" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">E-</text>
+<rect x="1004" y="594" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="606" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A-</text>
+<rect x="1004" y="624" width="12" height="12" fill="#f2c94c" stroke="#7a5c00" stroke-width="1.5"/>
+<text x="1026" y="636" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">A+</text>
+<text x="1108" y="580" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Cell 4</text>
+<text x="1108" y="602" font-size="16" text-anchor="middle" font-weight="400" fill="#52606d">1 kg</text>
+<text x="1085" y="108" font-size="18" text-anchor="middle" font-weight="700" fill="#1f2933">Load cells (parallel)</text>
+<rect x="620" y="700" width="540" height="80" rx="8" fill="#fff5f5" stroke="#d62828" stroke-width="2"/>
+<text x="640" y="732" font-size="18" text-anchor="start" font-weight="700" fill="#1f2933">Power all three modules from 3V3, never 5V.</text>
+<text x="640" y="760" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">FPGA pins 76, 77, 48, 49, 31 and 32 are 3.3 V only.</text>
+<polyline points="60,835 96,835" fill="none" stroke="#d62828" stroke-width="3"/>
+<text x="106" y="841" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">3V3</text>
+<polyline points="184,835 220,835" fill="none" stroke="#222222" stroke-width="3"/>
+<text x="230" y="841" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">GND</text>
+<polyline points="308,835 344,835" fill="none" stroke="#1769c2" stroke-width="3"/>
+<text x="354" y="841" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">Clock (CLK / SCK)</text>
+<polyline points="544,835 580,835" fill="none" stroke="#d97706" stroke-width="3"/>
+<text x="590" y="841" font-size="16" text-anchor="start" font-weight="400" fill="#1f2933">Data (DIO / DT)</text>
+<text x="1160" y="841" font-size="16" text-anchor="end" font-weight="400" fill="#52606d">Module pin order is schematic: follow the labels.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiYjlhZmE5OS0zMjA5LTRlMzItOWIxNy04OGU0YzU1M2E4NWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaH6K5LTrbc6ml0KqRjNGvvwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyNGMwODcxNi1hOWM2LTQ2ZDktODNiOC1kNGM2MjU0ZmJlOGJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo6nEVqaLhYTal/wq2KvwKZgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggX0ldcpc6a9VO1lDp8HaGZplymLl7loClKoUkojSkbOmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaEUS5fq+xGmTtdGv4vB0XCwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIM2N0d2s2GnhmDZqOEBZhOMnzdUILRhOsc80nygY84+kZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUOeZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJiOWFmYTk5LTMyMDktNGUzMi05YjE3LTg4ZTRjNTUzYTg1Zi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVlMWQ1ZTU3LTJmMzgtNGExNi1iOWIzLWQ5MDg5NmUwMDcyNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBfSV1ylzpr1U7WUOnwdoZmmXKYuXuWgKUqhSSiNKRs6aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggfcVhAr6ysH7dIs/QuYiDOdqY0B5ON2ej67VvwDnYTSaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggAb+ERs0hzrcGRLAc+K/HCmowfn9kBtPzvBHTso8A/eJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDg16CRHqhWO4LIBd+/ugV85MeG3DgJvdDPWlgwOoqaZFiA1E8uIhK/GR146Am/I3H0aShhPMB0DOVYOK2BiniU=</c2pa:manifest></metadata></svg>
