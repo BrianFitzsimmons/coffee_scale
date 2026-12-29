@@ -32,6 +32,11 @@ In Progress:
     - Smoothing of values to decrease jitter (currently ranges ~0.5g)
 
 ## Controls
+| Button | Short press | Hold 1 s |
+|---|---|---|
+| S1 (timer) | Start / pause | Reset to 00:00 |
+| S2 (scale) | Tare | On / off |
+
 | Short Press        | Long Press (1+ second) |
 Timer Button:
 | Start/Pause        | Reset to 00:00         |
@@ -57,9 +62,22 @@ Scale Button:
 - [One button module that separates short and long presses]
 
 ## Build and Flash
-1. [Clone the repo]
-2. [Open fpga_project/fpga_project.gprj in GOWIN]
-3. [Synthesize, place and route, program]
+
+**You'll need:** GOWIN EDA (the free Education edition works) and a USB-C data cable.
+
+1. Clone the repo:
+   ```
+   git clone https://github.com/BrianFitzsimmons/coffee_scale.git
+   ```
+2. Open `fpga_project/fpga_project.gprj` in GOWIN. The device should be `GW1NR-LV9QN88PC6/I5` (GW1NR-9C).
+3. Under **Project > Configuration > Synthesize**, set the Verilog language to **SystemVerilog 2017** and the top module to `top`. These settings aren't stored in the repo.
+4. Run **Synthesize**, then **Place & Route**. The bitstream is saved to `fpga_project/impl/pnr/fpga_project.fs`.
+5. Connect the board over USB, open the **Programmer**, and select the `.fs` file.
+6. Choose where to load it:
+   - **SRAM Mode, SRAM Program:** fast and best for testing, but lost when power is removed.
+   - **Embedded Flash Mode, embFlash Erase, Program:** stays on the board, so it runs from any USB power supply.
+
+Both displays stay dark until you turn the scale on by holding S2 for 1 second.
 
 ## Calibration
 [Method, reference weight, and how to change cal_factor_lp]
